@@ -1,7 +1,7 @@
 # Installation
 ## Setup Raspberry Pi
 Firstly we will setup the Raspberry Pi and the server with which the E-Ink display will communication with.
-### Step 1 - Burning our image on your microSD card (must be `TODO` GB or more)
+### Step 1 - Installing our image on your microSD card (microSD must be `TODO` GB or more)
 1. Download [our image](https://TODO-ADD-LINK) to your computer
 2. **Launch Raspberry Pi Imager** on your PC. You can [download Raspberry Pi Imager](https://www.raspberrypi.org/downloads/) if you don’t have it already
 
