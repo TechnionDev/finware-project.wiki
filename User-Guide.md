@@ -42,8 +42,6 @@ Firstly we will setup the Raspberry Pi and the server with which the E-Ink displ
 
 3. Select your WiFi network from the list, enter your password and submit
 
-
-### Done!
 That's it, everything in the Raspberry Pi is configured. You can make sure it is up and running by navigating to https://raspberrypi.local/
 
 ## Setup Credit Cards & Configuration
