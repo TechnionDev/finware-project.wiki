@@ -2,6 +2,6 @@
   * [Diagram](#diagram)
   * [Case](#case)
 
-# E-Ink
+# E-Ink Display
 ## Diagram
 ## Case
