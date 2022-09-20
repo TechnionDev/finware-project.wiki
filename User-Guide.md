@@ -7,7 +7,6 @@
   * [Setup Credit Cards & Configuration](#setup-credit-cards---configuration)
   * [Setup the E-Ink display](#setup-the-e-ink-display)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 # Installation
 ## Setup Raspberry Pi
