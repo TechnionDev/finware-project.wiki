@@ -1,4 +1,4 @@
-Welcome to the finware-project wiki!
+Welcome to the finware-project wiki! \
 Please browse the pages on the right
 
 ## Security
