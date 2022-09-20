@@ -34,7 +34,7 @@ Firstly we will setup the Raspberry Pi and the server with which the E-Ink displ
 
 
 ### Done!
-That's it, everything in the Raspberry Pi is configured. You can make sure it is up and running by navigating to https://raspberrypi.local/ \
+That's it, everything in the Raspberry Pi is configured. You can make sure it is up and running by navigating to https://raspberrypi.local/
 
 ## Setup Credit Cards & Configuration
 The next step will be to add the credentials of each credit card you want to monitor
