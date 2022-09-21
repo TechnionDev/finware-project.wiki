@@ -3,10 +3,14 @@
     + [Step 1 - Installing our image on your microSD card (microSD must be `TODO` GB or more)](#step-1---installing-our-image-on-your-microsd-card--microsd-must-be--todo--gb-or-more-)
     + [Step 2 - Power on your Raspberry Pi](#step-2---power-on-your-raspberry-pi)
     + [Step 3 - Connect Raspberry Pi to WiFi](#step-3---connect-raspberry-pi-to-wifi)
-    + [Done!](#done-)
-  * [Setup Credit Cards & Configuration](#setup-credit-cards---configuration)
   * [Setup the E-Ink display](#setup-the-e-ink-display)
-
+    + [Required Hardware](#required-hardware)
+    + [Assembling](#assembling)
+- [Quickstart](#quickstart)
+  * [Configuration Portal](#configuration-portal)
+    + [Step 1 - Add Credit Cards](#step-1---add-credit-cards)
+    + [Step 2 - Personalize Configuration](#step-2---personalize-configuration)
+  * [Pairing the Display and Raspberry Pi](#pairing-the-display-and-raspberry-pi)
 
 # Installation
 ## Setup Raspberry Pi
@@ -44,7 +48,34 @@ Firstly we will setup the Raspberry Pi and the server with which the E-Ink displ
 
 That's it, everything in the Raspberry Pi is configured. You can make sure it is up and running by navigating to https://raspberrypi.local/
 
-## Setup Credit Cards & Configuration
+
+## Setup the E-Ink display
+The final product: // TODO: Add image
+
+### Required Hardware
+To achieve the final product you will need to get the following pieces:
+Part | Explanation | Link
+--- | --- | ---
+T5 V2.3.1 | This is the E-Ink display | [Aliexpress](https://www.aliexpress.com/item/32869729970.html)
+3.7V 2000mAh LI-PO Battery | The battery of the project | [Aliexpress](https://www.aliexpress.com/item/1005003688825515.html?_randl_currency=ILS&_randl_shipto=IL&src=google&src=google&albch=shopping&acnt=494-037-6276&slnk=&plac=&mtctp=&albbt=Google_7_shopping&albagn=888888&isSmbAutoCall=false&needSmbHouyi=false&albcp=17224210230&albag=137138456112&trgt=297309937605&crea=he1005003688825515&netw=u&device=c&albpg=297309937605&albpd=he1005003688825515&gclid=Cj0KCQjw7KqZBhCBARIsAI-fTKK8FslaJt2Ze30DonW47nTS3cblN_L16EftH8b-KVDqpdMF76qHDPgaAqWpEALw_wcB&gclsrc=aw.ds&aff_fcid=c1b13592ca794248ad5409d50cee8d79-1663753268617-09783-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=c1b13592ca794248ad5409d50cee8d79-1663753268617-09783-UneMJZVf&terminal_id=3ab60355abcc4728808f4ea4ccb8aa5e&afSmartRedirect=y)
+3D Printed Case | The case that will hold all of the parts and will stick to the fridge | //TODO 
+2 X Buttons 4.3mm | These are the `Next` and `Hide` Buttons | [Aliexpress](https://www.aliexpress.com/item/1005004496519915.html?_randl_currency=ILS&_randl_shipto=IL&src=google&src=google&albch=shopping&acnt=494-037-6276&slnk=&plac=&mtctp=&albbt=Google_7_shopping&albagn=888888&isSmbAutoCall=false&needSmbHouyi=false&albcp=17227136080&albag=136584076036&trgt=299423776478&crea=he1005004496519915&netw=u&device=c&albpg=299423776478&albpd=he1005004496519915&gclid=Cj0KCQjw7KqZBhCBARIsAI-fTKIp4SBYX7xBqo7bbv7LwmsXHCv0yQezxqafTTg-DNtttfPs4oPFRMUaAlYZEALw_wcB&gclsrc=aw.ds&aff_fcid=1d8c97d516a24323b8ad66674ffcf088-1663753144762-00111-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=1d8c97d516a24323b8ad66674ffcf088-1663753144762-00111-UneMJZVf&terminal_id=3ab60355abcc4728808f4ea4ccb8aa5e&afSmartRedirect=y)
+Jumper Cables | Used to solder the different parts together
+Magents? //TODO | Used on the back of the case to stick to the fridge
+
+### Assembling
+Now that you have all the parts, it is time to assemble all the parts into the final product.\
+//TODO: Add diagram
+1. //TODO (e.g. connect battery to T5 2.13 put in case, glue buttons etc)
+
+
+# Quickstart
+## Configuration Portal
+The configuration portal (accessed at https://raspberrypi.local/) is used to configure and manage pretty much everything relating to the product, including the credit cards to use, the refresh rate of the display and more. 
+
+After these quickstart steps, you will have real data shown on the E-Ink display.
+
+### Step 1 - Add Credit Cards
 The next step will be to add the credentials of each credit card you want to monitor
 1. Connect to the same WiFi as the one you have configured for the Raspberry Pi
 2. Navigate to https://raspberrypi.local/ and select the "Credit Cards" menu item
@@ -53,16 +84,21 @@ The next step will be to add the credentials of each credit card you want to mon
 3. Press the `Add Account` button
 <img src="https://user-images.githubusercontent.com/10295509/191369824-025d2f4c-50c6-4e4b-b35d-914dccf413f5.png" width="200" />
 
-4. Pick your credit card company, enter the relevant credentials and press `Create`
+4. Select your credit card company from the list, enter the relevant credentials presented to you and press `Create`
 <img src="https://user-images.githubusercontent.com/10295509/191370071-1e91a66a-c002-41e5-b601-7d1e2ca7d6e2.png" width="200" />
 
-5. Navigate to https://raspberrypi.local/ and select the "General Config" menu item
-6. Change any setting you want to be different from the default
+### Step 2 - Personalize Configuration
+1. Navigate to https://raspberrypi.local/ and select the "General Config" menu item
+2. Change any setting you want to be different from the default
+    Setting Name | Explanation 
+    --- | ---
+    display_refresh_frequency_minutes| How many minutes should the display sleep for before updating it's local data from the Raspberry Pi
+    expense_budget | Your approximated monthly budget you want to try and stay below
+    month_cycle_start_day | On what day of the month you want to start reading your spending data from
+    scrape_frequency_hours | Query the credit card companies for new data each `scrape_frequency_hours`
 
-## Setup the E-Ink display
-//TODO...
-
-
+## Pairing the Display and Raspberry Pi
+// TODO
 
 
 <!-- ## E-Ink Display -->
