@@ -1,5 +1,6 @@
 Welcome to the finware-project wiki! \
 Please browse the pages on the right
+- For the installation and quickstart guide please checkout
 
 ## Security
 The final product is completely secured // TODO: explain
