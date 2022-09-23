@@ -41,7 +41,7 @@ Firstly we will setup the Raspberry Pi and the server with which the E-Ink displ
 
 ### Step 3 - Connect Raspberry Pi to WiFi
 1. Connect to the "Finware" WiFi access point from your smart phone, using the password: **`finware!`**
-2. Open your browser on your smartphone and navigate to https://raspberrypi.local/wifi\
+2. Open your browser on your smartphone and navigate to https://raspberrypi.local/wifi
 <img src="https://user-images.githubusercontent.com/10295509/191369338-4b30bade-0eed-48e6-ac03-567aa8baa341.png" width="200" />
 
 3. Select your WiFi network from the list, enter your password and submit
