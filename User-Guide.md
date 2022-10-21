@@ -1,6 +1,6 @@
 - [Installation](#installation)
   * [Setup Raspberry Pi](#setup-raspberry-pi)
-    + [Step 1 - Installing our image on your microSD card (microSD must be `TODO` GB or more)](#step-1---installing-our-image-on-your-microsd-card--microsd-must-be--todo--gb-or-more-)
+    + [Step 1 - Installing our image on your microSD card (microSD must be `32` GB or more)](#step-1---installing-our-image-on-your-microsd-card--microsd-must-be--todo--gb-or-more-)
     + [Step 2 - Power on your Raspberry Pi](#step-2---power-on-your-raspberry-pi)
     + [Step 3 - Connect Raspberry Pi to WiFi](#step-3---connect-raspberry-pi-to-wifi)
   * [Setup the E-Ink display](#setup-the-e-ink-display)
