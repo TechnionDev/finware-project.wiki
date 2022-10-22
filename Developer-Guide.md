@@ -40,6 +40,7 @@ The data that is communicated between the RPI and the E-ink is based on Json for
 This is the diagram of the E-ink (LilyGo T5 2.3) IO setup based on [this](https://randomnerdtutorials.com/esp32-deep-sleep-arduino-ide-wake-up-sources/) article:
 
 ![image](https://user-images.githubusercontent.com/62950966/197338681-32919e9a-53ea-4563-b0c8-b6c9ccf637c0.png)
+<img src="https://user-images.githubusercontent.com/62950966/197338681-32919e9a-53ea-4563-b0c8-b6c9ccf637c0.png" height="100" />
 
 # Examples For Adding Features
 
