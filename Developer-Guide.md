@@ -8,7 +8,7 @@
 This page is meant to help future developers build on this project, or just for curious folks who want to learn more about the architecture and decisions taken in the construction of this product
 # Configuration Portal
 ## Israeli Bank Scraping
-The RPI uses the [israeli-bank-scrapers](https://github.com/eshaham/israeli-bank-scrapers), open source project, in order to scrape the financial information of the user. 
+The RPI uses the [israeli-bank-scrapers](https://github.com/eshaham/israeli-bank-scrapers) open source project, in order to scrape the financial information of the user. 
 ## Product Security
 The final product is completely secured 
 
