@@ -7,7 +7,8 @@
 
 This page is meant to help future developers build on this project, or just for curious folks who want to learn more about the architecture and decisions taken in the construction of this product
 # Configuration Portal
-
+## Product Security
+The final product is completely secured // TODO: explain
 
 # E-Ink Display
 In this section we will introduce some of the interesting coding decisions taken in the E-ink component
