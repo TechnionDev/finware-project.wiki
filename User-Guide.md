@@ -50,7 +50,9 @@ That's it, everything in the Raspberry Pi is configured. You can make sure it is
 
 
 ## Setup the E-Ink display
-The final product: // TODO: Add image
+The final product: 
+![image](https://user-images.githubusercontent.com/62950966/197339261-4b23ff8c-5136-4759-8565-c0df87719803.png)
+
 
 ### Required Hardware
 To achieve the final product you will need to get the following pieces:
