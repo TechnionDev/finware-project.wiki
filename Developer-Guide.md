@@ -11,6 +11,7 @@ This page is meant to help future developers build on this project, or just for 
     * <!--TODO…-->
 ## Product Security
 The final product is completely secured 
+
     * <!--TODO…-->
 # E-Ink Display
 In this section we will introduce some of the interesting coding decisions taken in the E-ink component
