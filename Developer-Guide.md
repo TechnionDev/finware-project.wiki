@@ -48,6 +48,5 @@ Lastly, to make sure that the new GPIO can also wake up the E-Ink, you'd need to
 
 ## Multiple E-Ink for One RPi
 
-Assuming a feature for multiple E-Ink displays for a single RPi such that each display would have a different set of accounts it watches.
-
-    * <!--TODO…-->
+Another implemented feature, is that you can have as many displays as you want to spread around the house that will all work simultaneously, using only a single RaspberryPi.
+This feature can be used to put multiple displays in different areas in the house.
