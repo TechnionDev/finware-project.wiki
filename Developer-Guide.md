@@ -25,8 +25,8 @@ The communication is done using a BLE (Bluetooth Low Energy) connection. the con
 At the initial paring of the two devices, a `passKey` is used as an authentication step. The `passKey` is displayed on the E-ink for the user to enter it in the configuration portal.
 The data that is communicated between the RPI and the E-ink is based on Json format, and deserialized using the `ArduinoJson` library. 
 
-## E-ink (LilyGo T5) IO setup
-This is the diagram of the E-ink (LilyGo T5) IO setup based on [this](https://randomnerdtutorials.com/esp32-deep-sleep-arduino-ide-wake-up-sources/) article:
+## E-ink (LilyGo T5 2.3) IO setup
+This is the diagram of the E-ink (LilyGo T5 2.3) IO setup based on [this](https://randomnerdtutorials.com/esp32-deep-sleep-arduino-ide-wake-up-sources/) article:
 
 ![image](https://user-images.githubusercontent.com/62950966/197338681-32919e9a-53ea-4563-b0c8-b6c9ccf637c0.png)
 
