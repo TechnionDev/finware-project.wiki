@@ -48,6 +48,4 @@ Lastly, to make sure that the new GPIO can also wake up the E-Ink, you'd need to
 
 Assuming a feature for multiple E-Ink displays for a single RPi such that each display would have a different set of accounts it watches.
 
-## Backend Changes
-
     * <!--TODO…-->
