@@ -10,9 +10,12 @@ This page is meant to help future developers build on this project, or just for 
 ## Israeli Bank Scraping
 The RPI uses the [israeli-bank-scrapers](https://github.com/eshaham/israeli-bank-scrapers) open source project, in order to scrape the financial information of the user. 
 ## Product Security
-The final product is completely secured 
+The final product is completely secured. This is achieved by implementing many technologies in each part of the project.
+1. HTTPS Certificate for the Configuration portal
+2. MITM protected Bluetooth pairing between the RPi and the display
+3. All the data is stored locally on your own RPi
 
-    * <!--TODO…-->
+
 # E-Ink Display
 In this section we will introduce some of the interesting coding decisions taken in the E-ink component
 
