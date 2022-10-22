@@ -49,4 +49,5 @@ Lastly, to make sure that the new GPIO can also wake up the E-Ink, you'd need to
 ## Multiple E-Ink for One RPi
 
 Another implemented feature, is that you can have as many displays as you want to spread around the house that will all work simultaneously, using only a single RaspberryPi.
+
 This feature can be used to put multiple displays in different areas in the house.
