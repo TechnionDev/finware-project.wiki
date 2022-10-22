@@ -4,5 +4,4 @@ This is a guide to help developers who want to use, modify or extend this projec
 Please browse the pages on the right
 - For the installation and quickstart guide please checkout the [User Guide](https://github.com/TechnionDev/finware-project/wiki/User-Guide)
 
-## Product Security
-The final product is completely secured // TODO: explain
+
