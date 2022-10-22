@@ -10,7 +10,6 @@
   * [Configuration Portal](#configuration-portal)
     + [Step 1 - Add Credit Cards](#step-1---add-credit-cards)
     + [Step 2 - Personalize Configuration](#step-2---personalize-configuration)
-  * [Pairing the Display and Raspberry Pi](#pairing-the-display-and-raspberry-pi)
 
 # Installation
 ## Setup Raspberry Pi
