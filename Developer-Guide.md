@@ -1,16 +1,22 @@
 - [Configuration Portal](#configuration-portal)
-  * [Files Hierarchy](#files-hierarchy)
+  * [Israeli Bank Scraping](#israeli-bank-scraping)
+  * [Product Security](#product-security)
 - [E-Ink Display](#e-ink-display)
-  * [Files Hierarchy](#files-hierarchy-1)
-  * [Learning Sources](#learning-sources)
-
+  * [Deep Sleep - RTC Data Memory](#deep-sleep---rtc-data-memory)
+  * [RPI communication with the E-ink](#rpi-communication-with-the-e-ink)
+  * [E-ink (LilyGo T5 2.3) IO setup](#e-ink--lilygo-t5-23--io-setup)
+- [Examples For Adding Features](#examples-for-adding-features)
+    + [Rescan button](#rescan-button)
+  * [Multiple E-Ink for One RPi](#multiple-e-ink-for-one-rpi)
 
 This page is meant to help future developers build on this project, or just for curious folks who want to learn more about the architecture and decisions taken in the construction of this product
 # Configuration Portal
 ## Israeli Bank Scraping
 The RPI uses the [israeli-bank-scrapers](https://github.com/eshaham/israeli-bank-scrapers) open source project, in order to scrape the financial information of the user. 
+
 ## Product Security
-The final product is completely secured. This is achieved by implementing many technologies in each part of the project.
+The final product is completely secured.
+This is achieved by implementing several technologies in each part of the project.
 1. HTTPS Certificate for the Configuration portal
 2. MITM protected Bluetooth pairing between the RPi and the display
 3. All the data is stored locally on your own RPi
