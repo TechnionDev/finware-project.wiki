@@ -93,8 +93,3 @@ The next step will be to add the credentials of each credit card you want to mon
     month_cycle_start_day | On what day of the month you want to start reading your spending data from
     scrape_frequency_hours | Query the credit card companies for new data each `scrape_frequency_hours`
 
-## Pairing the Display and Raspberry Pi
-// TODO
-
-
-<!-- ## E-Ink Display -->
