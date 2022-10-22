@@ -63,13 +63,7 @@ T5 V2.3.1 | This is the E-Ink display | [Aliexpress](https://www.aliexpress.com/
 3D Printed Case | The case that will hold all of the parts and will stick to the fridge |  [3D model](https://github.com/TechnionDev/finware-project/blob/master/eink-display/Finware%20Case%20Mk4.stl)
 2 X Buttons 4.3mm | These are the `Next` and `Hide` Buttons | [Aliexpress](https://www.aliexpress.com/item/1005004496519915.html?_randl_currency=ILS&_randl_shipto=IL&src=google&src=google&albch=shopping&acnt=494-037-6276&slnk=&plac=&mtctp=&albbt=Google_7_shopping&albagn=888888&isSmbAutoCall=false&needSmbHouyi=false&albcp=17227136080&albag=136584076036&trgt=299423776478&crea=he1005004496519915&netw=u&device=c&albpg=299423776478&albpd=he1005004496519915&gclid=Cj0KCQjw7KqZBhCBARIsAI-fTKIp4SBYX7xBqo7bbv7LwmsXHCv0yQezxqafTTg-DNtttfPs4oPFRMUaAlYZEALw_wcB&gclsrc=aw.ds&aff_fcid=1d8c97d516a24323b8ad66674ffcf088-1663753144762-00111-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=1d8c97d516a24323b8ad66674ffcf088-1663753144762-00111-UneMJZVf&terminal_id=3ab60355abcc4728808f4ea4ccb8aa5e&afSmartRedirect=y)
 Jumper Cables | Used to solder the different parts together
-Magents? //TODO | Used on the back of the case to stick to the fridge
-
-### Assembling
-Now that you have all the parts, it is time to assemble all the parts into the final product.\
-//TODO: Add diagram
-1. //TODO (e.g. connect battery to T5 2.13 put in case, glue buttons etc)
-
+Magents| Used on the back of the case to stick to the fridge
 
 # Quickstart
 ## Configuration Portal
