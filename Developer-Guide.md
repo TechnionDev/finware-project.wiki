@@ -25,5 +25,5 @@ The data that is communicated between the RPI and the E-ink is based on Json for
 ## E-ink (LilyGo T5) IO setup
 This is the diagram of the E-ink (LilyGo T5) IO setup:
 
-![image](https://user-images.githubusercontent.com/62950966/197338681-32919e9a-53ea-4563-b0c8-b6c9ccf637c0.png)
+[image](https://user-images.githubusercontent.com/62950966/197338681-32919e9a-53ea-4563-b0c8-b6c9ccf637c0.png)
 
