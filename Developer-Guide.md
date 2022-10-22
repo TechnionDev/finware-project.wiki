@@ -17,9 +17,10 @@ The RPI uses the [israeli-bank-scrapers](https://github.com/eshaham/israeli-bank
 ## Product Security
 The final product is completely secured.
 
-This is achieved by implementing several technologies in each part of the project.
+This is achieved by implementing several technologies in each part of the project:
 1. HTTPS Certificate for the Configuration portal
 2. MITM protected Bluetooth pairing between the RPi and the display
+
 3. All the data is stored locally on your own RPi
 
 
