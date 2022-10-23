@@ -49,7 +49,7 @@ Firstly we will setup the Raspberry Pi and the server with which the E-Ink displ
 1. Connect to your Raspberry Pi with SSH (`icst@finware.local`, default password: `icst`)
 2. Generate a new certificate with the command: /opt/finware-project/configuration-portal/scripts/gen_cert.sh
 3. Replace default `icst` password with your own secure password
-4. Replace the default password (`password`) of the Configuration Portal to one of your choice through the config page (https://finware.local/config)
+
 
 
 That's it, everything in the Raspberry Pi is configured. You can make sure it is up and running by navigating to https://raspberrypi.local/
@@ -98,4 +98,4 @@ The next step will be to add the credentials of each credit card you want to mon
     expense_budget | Your approximated monthly budget you want to try and stay below
     month_cycle_start_day | On what day of the month you want to start reading your spending data from
     scrape_frequency_hours | Query the credit card companies for new data each `scrape_frequency_hours`
-
+3. Replace the default password (`password`) through the config page
