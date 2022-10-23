@@ -90,12 +90,13 @@ The next step will be to add the credentials of each credit card you want to mon
 <img src="https://user-images.githubusercontent.com/10295509/191370071-1e91a66a-c002-41e5-b601-7d1e2ca7d6e2.png" width="200" />
 
 ### Step 2 - Personalize Configuration
-1. Navigate to https://raspberrypi.local/ and select the "General Config" menu item
-2. Change any setting you want to be different from the default
+1. Navigate to https://raspberrypi.local/ and enter the default password: `password`
+2. Select the "General Config" menu item
+3. Change any setting you want to be different from the default
     Setting Name | Explanation 
     --- | ---
     display_refresh_frequency_minutes| How many minutes should the display sleep for before updating it's local data from the Raspberry Pi
     expense_budget | Your approximated monthly budget you want to try and stay below
     month_cycle_start_day | On what day of the month you want to start reading your spending data from
     scrape_frequency_hours | Query the credit card companies for new data each `scrape_frequency_hours`
-3. Replace the default password (`password`) through the config page
+4. Replace the default password with your own secure password
