@@ -43,6 +43,11 @@ Firstly we will setup the Raspberry Pi and the server with which the E-Ink displ
 2. Open your browser on your smartphone and navigate to https://raspberrypi.local/wifi
 <img src="https://user-images.githubusercontent.com/10295509/191369338-4b30bade-0eed-48e6-ac03-567aa8baa341.png" width="200" />
 
+### Step 4 - Personalize RPi
+1. Connect to your Raspberry Pi with SSH (`icst@finware.local`, default password: `icst`)
+2. Generate a new certificate with the command: /opt/finware-project/configuration-portal/scripts/gen_cert.sh
+3. Replace default `icst` password with your own secure password
+
 3. Select your WiFi network from the list, enter your password and submit
 
 That's it, everything in the Raspberry Pi is configured. You can make sure it is up and running by navigating to https://raspberrypi.local/
