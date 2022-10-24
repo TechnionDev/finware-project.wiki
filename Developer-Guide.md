@@ -56,9 +56,3 @@ To add another button you'd need another RTC GPIO pin.
 So in that function a new `else if` for the new button needs to be added. The `else if` would call the handler of that rescan action.
 
 Lastly, to make sure that the new GPIO can also wake up the E-Ink, you'd need to add it to the mask for the deep sleep wakeup (`BUTTON_PIN_BITMASK`).
-
-## Multiple E-Ink for One RPi
-
-Another implemented feature, is that you can have as many displays as you want to spread around the house that will all work simultaneously, using only a single RaspberryPi.
-
-This feature can be used to put multiple displays in different areas in the house.
